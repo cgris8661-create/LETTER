@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6eddf">
+  <title>A Little message for You 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="paper-decor decor-one">✿</div>
+  <div class="paper-decor decor-two">♡</div>
+
+  <div class="letter-loading" id="letterLoading" role="status"
+       aria-live="polite" aria-hidden="true" hidden>
+    <div class="letter-loading-card">
+      <span class="loading-heart" aria-hidden="true">♡</span>
+      <p>Opening your letter<span class="loading-dots" aria-hidden="true">...</span></p>
+    </div>
+  </div>
+
+  <div class="letter-loading" id="memoriesLoading" role="status"
+       aria-live="polite" aria-hidden="true" hidden>
+    <div class="letter-loading-card">
+      <span class="loading-heart" aria-hidden="true">📸</span>
+      <p>Opening our memories<span class="loading-dots" aria-hidden="true">...</span></p>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="logo" href="#home">✿</a>
+  </header>
+
+  <main>
+    
+    <section class="hero" id="home">
+      <p class="eyebrow">A VERY Confidential DOCUMENT</p>
+      <h1>To my fiiirend <br><span>.</span></h1>
+      <p class="hero-text">
+        I made you a thing. Please act surprised.
+      </p>
+
+      <a class="envelope-button" href="letter.html"
+         aria-label="Open your letter">
+        <span class="envelope">
+          <span class="envelope-heart">♡</span>
+        </span>
+        <span class="open-hint">CLICK TO OPEN ↑</span>
+      </a>
+
+      <p class="tiny-note">Made with AI but with love  ♡</p>
+      <a class="primary-button gallery-link" href="memories.html">
+        Open our memories 📸
+      </a>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="final-section section-wrap" id="surprise">
+      <div class="final-card">
+        <span class="big-heart">♡</span>
+        <p class="eyebrow">ONE LAST THING</p>
+        <h2>Okay, jokes aside...</h2>
+        <p>
+          “I'm really really appriciate that u are my friend. hope we create many more beautiful memories together. You mean the world to me and I'm grateful for your friendship. ♡
+        </p>
+
+        <button id="surpriseBtn" class="primary-button" type="button">
+          One last important message 👀
+        </button>
+
+        <p id="secretMessage" class="secret-message hidden">
+          Official announcement: you're stuck with me as a friend.
+          No refunds, no exchanges, no customer support. 😂♡
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love ♡</p>
+   
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6eddf">
+  <title>Our Memories 📸</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="letter-loading" id="memoriesLoading" role="status"
+       aria-live="polite" aria-hidden="true">
+    <div class="letter-loading-card">
+      <span class="loading-heart" aria-hidden="true">📸</span>
+      <p>Opening our memories<span class="loading-dots" aria-hidden="true">...</span></p>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="logo" href="index.html">little memories ✿</a>
+    <a class="small-button back-button" href="index.html">
+      ← Back
+    </a>
+  </header>
+
+  <main>
+    <section class="memories section-wrap" id="memories">
+      <p class="eyebrow">EXHIBIT A: US BEING US</p>
+      <h1>Little pieces of chaos 📸</h1>
+      <p class="section-description">
+        A few memories, a few pixels, and absolutely no normal behavior.
+        Add your photos and videos to the media folder, then update the file
+        names below.
+      </p>
+
+      <div class="photo-grid">
+        <figure class="polaroid tilt-left">
+          <img src="media/photo1.jpg" alt="A favorite memory"
+               loading="lazy">
+          <figcaption>Proof we occasionally touch grass.</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="media/photo2.jpg" alt="A funny moment together"
+               loading="lazy">
+          <figcaption>Two brain cells. Shared custody.</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img src="media/photo3.jpg" alt="Another friendship memory"
+               loading="lazy">
+          <figcaption>Would absolutely do this again.</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="media/photo4.jpg" alt="One of the favourite photo of you"
+               loading="lazy">
+          <figcaption>One of the favourite photo of you.</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img src="media/photo5.jpg" alt="A day together"
+               loading="lazy">
+          <figcaption>Core memory unlocked.</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img src="media/photo6.jpg" alt="A silly moment together"
+               loading="lazy">
+          <figcaption>We were definitely being normal but cool.</figcaption>
+        </figure>
+
+        <figure class="polaroid memory-video-card">
+          <video class="memory-video" controls preload="metadata"
+                 poster="video1.jpg">
+            <source src="media/video1.mp4" type="video/mp4">
+            Sorry, your browser cannot play this video.
+          </video>
+          <figcaption>A little moment in motion.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="small-button back-button" href="index.html">
+      ← Back
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
